@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<body>
+
+    <h1>Bank Dashboard</h1>
+
+    <hr>
+
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="/create/">Create Account</a></li>
+        <li><a href="/deposit/">Deposit</a></li>
+        <li><a href="/withdraw/">Withdraw</a></li>
+        <li><a href="/balance/">Check Balance</a></li>
+        <li><a href="/transfer/">Transfer Money</a></li>
+        <li><a href="/history/">Transaction History</a></li>
+        <li><a href="/customer/">Customer Details</a></li>
+        <li><a href="/logout/">Logout</a></li>
+        <div class="dashboard">
+<div class="card">Balance</div>
+<div class="card">Deposit</div>
+<div class="card">Withdraw</div>
+</div>
+    </ul>
+
+    <hr>
+
+    <h2>Welcome</h2>
+    <p>Welcome to your bank management system dashboard.</p>
+
+</body>
+</html>

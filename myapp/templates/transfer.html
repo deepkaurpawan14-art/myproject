@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transfer Money</title>
+</head>
+
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<body>
+
+<h2>Transfer Money</h2>
+<div class="card">
+<form>...</form>
+
+<form method="post">
+    {% csrf_token %}
+
+    <label>From Account Number:</label>
+    <input type="text" name="from_account" required>
+    <br><br>
+
+    <label>To Account Number:</label>
+    <input type="text" name="to_account" required>
+    <br><br>
+
+    <label>Amount:</label>
+    <input type="number" name="amount" required>
+    <br><br>
+
+    <button type="submit">Transfer</button>
+
+</form>
+
+<br>
+
+<a href="/">Back to Home</a>
+
+</body>
+</html>

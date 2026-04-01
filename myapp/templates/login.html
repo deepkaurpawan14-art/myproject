@@ -1,0 +1,34 @@
+<html>
+<head>
+<title>Login</title>
+</head>
+ 
+<meta charset="UTF-8">
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<body>
+    
+
+<div class="login-container">
+<div class="form-box"></div>    
+    <h2>Login</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        
+        <input type="text" name="account_number" placeholder="Account Number" required>
+        
+        <input type="password" name="password" placeholder="Password" required>
+        
+        <button type="submit">Login</button>
+    </form>
+
+    {% if error %}
+    <p class="error">{{ error }}</p>
+    {% endif %}
+</div>
+</form>
+
+</body>
+</html>

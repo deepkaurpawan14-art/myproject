@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Create Account</title>
+</head>
+
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<body>
+
+<h2>Create Bank Account</h2>
+<div class="form-box"></div>
+
+<form method="post">
+{% csrf_token %}
+
+Name:<input type="text" name="name"><br><br>
+
+Account Number:<input type="text" name="account"><br><br>
+
+Balance:<input type="text" name="balance"><br><br>
+
+<button type="submit">Create</button>
+
+</form>
+
+</body>
+</html>

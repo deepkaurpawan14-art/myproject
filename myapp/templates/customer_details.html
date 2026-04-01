@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Details</title>
+</head>
+
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<body>
+
+<h2>Customer Details</h2>
+<div class="card">
+<h3>Balance: ₹5000</h3>
+</div>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Account Number</th>
+        <th>Balance</th>
+    </tr>
+
+    {% for c in customers %}
+    <tr>
+        <td>{{ c.name }}</td>
+        <td>{{ c.account_number }}</td>
+        <td>{{ c.balance }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">Back to Home</a>
+
+</body>
+</html>

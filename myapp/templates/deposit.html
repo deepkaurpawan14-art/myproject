@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deposit Money</title>
+</head>
+
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<body>
+
+<h1>Deposit Money</h1>
+<div class="card">
+<form>...</form>
+</div>
+
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="account_number" placeholder="Account Number"><br><br>
+    <input type="number" name="amount" placeholder="Amount"><br><br>
+    <button type="submit">Deposit</button>    
+</form>
+
+</form>
+
+<br>
+
+<a href="/">Back to Home</a>
+
+</body>
+</html>
+
